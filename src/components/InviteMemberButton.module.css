@@ -1,0 +1,19 @@
+.inviteButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+.inviteButton:hover {
+  opacity: 0.9;
+}

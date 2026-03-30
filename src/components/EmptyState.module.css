@@ -1,0 +1,9 @@
+.emptyState {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+.emptyState p {
+  font-size: 15px;
+}

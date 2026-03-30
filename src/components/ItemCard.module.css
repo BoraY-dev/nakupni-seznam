@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--gray);
+  margin-bottom: 8px;
+}
+
+.cardCompleted {
+  opacity: 0.6;
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nameCompleted {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.addedBy {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.completeButton {
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.removeButton {
+  background: var(--danger);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}

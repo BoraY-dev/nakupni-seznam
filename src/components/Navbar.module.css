@@ -1,0 +1,49 @@
+.navbar {
+  background: var(--light);
+  padding: 10px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 80px;
+  object-fit: contain;
+}
+
+.appName {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.right {
+  font-size: 15px;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.profile {
+  background: var(--gray);
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.userSwitch {
+  background: var(--gray);
+  color: var(--dark);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
